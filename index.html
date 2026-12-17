@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Flexible plans for focused teams." />
+    <title>Orbit plans - Simple pricing for better work</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-glow glow-one" aria-hidden="true"></div>
+    <div class="page-glow glow-two" aria-hidden="true"></div>
+    <main class="pricing-page">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Orbit home"><span class="brand-mark">✦</span>orbit<span class="brand-dot">.</span></a>
+        <a class="header-link" href="#plans">Compare plans <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <section class="hero" id="top">
+        <p class="eyebrow">PLANS THAT MOVE WITH YOU</p>
+        <h1>Make space for<br /><em>big ideas.</em></h1>
+        <p class="intro">Simple, thoughtful tools to bring your work into focus.<br class="desktop-break" /> Start small, then grow when you are ready.</p>
+
+        <div class="billing-control" role="group" aria-label="Billing period">
+          <button class="billing-button is-active" type="button" data-period="monthly" aria-pressed="true">Monthly</button>
+          <button class="billing-button" type="button" data-period="yearly" aria-pressed="false">Yearly <span class="save-pill">Save 20%</span></button>
+        </div>
+      </section>
+
+      <section class="plans" id="plans" aria-label="Pricing plans">
+        <article class="plan-card">
+          <div class="plan-heading"><div><p class="plan-label">FOR STARTING OUT</p><h2>Starter</h2></div><span class="plan-icon icon-starter">○</span></div>
+          <p class="plan-description">The essentials to organize your day and find your flow.</p>
+          <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="0" data-yearly="0">0</span><span class="period">per month</span></div>
+          <p class="price-note">Free forever</p>
+          <a class="plan-button secondary-button" href="#get-started">Get started <span aria-hidden="true">→</span></a>
+          <div class="feature-divider"></div><p class="feature-title">Everything you need to begin</p>
+          <ul class="features"><li>Unlimited personal tasks</li><li>3 active projects</li><li>Basic task views</li><li>Weekly progress insights</li><li>Mobile and desktop access</li></ul>
+        </article>
+
+        <article class="plan-card popular-card">
+          <div class="popular-ribbon">MOST POPULAR</div>
+          <div class="plan-heading"><div><p class="plan-label">FOR GETTING THINGS DONE</p><h2>Pro</h2></div><span class="plan-icon icon-pro">✦</span></div>
+          <p class="plan-description">More power for people who want to turn momentum into progress.</p>
+          <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="12" data-yearly="115">12</span><span class="period">per month</span></div>
+          <p class="price-note yearly-note">Billed monthly</p>
+          <a class="plan-button primary-button" href="#get-started">Start free trial <span aria-hidden="true">→</span></a>
+          <div class="feature-divider"></div><p class="feature-title">Everything in Starter, plus</p>
+          <ul class="features"><li>Unlimited projects and views</li><li>Smart reminders and due dates</li><li>Custom themes and widgets</li><li>Advanced progress insights</li><li>Priority support</li></ul>
+        </article>
+
+        <article class="plan-card">
+          <div class="plan-heading"><div><p class="plan-label">FOR TEAMS IN SYNC</p><h2>Team</h2></div><span class="plan-icon icon-team">◈</span></div>
+          <p class="plan-description">A shared space for ambitious teams to plan, build, and celebrate.</p>
+          <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="24" data-yearly="230">24</span><span class="period">per month</span></div>
+          <p class="price-note yearly-note">Billed monthly</p>
+          <a class="plan-button secondary-button" href="#get-started">Choose Team <span aria-hidden="true">→</span></a>
+          <div class="feature-divider"></div><p class="feature-title">Everything in Pro, plus</p>
+          <ul class="features"><li>Shared team workspaces</li><li>Roles and permission controls</li><li>Team goals and reporting</li><li>Collaborative project views</li><li>Dedicated support channel</li></ul>
+        </article>
+      </section>
+
+      <p class="trust-note" id="get-started"><span aria-hidden="true">✦</span> No credit card required <span class="note-dot">•</span> Cancel anytime</p>
+      <footer>© 2026 Orbit. A calmer way to work.</footer>
+    </main>
+  </body>
+</html>
